@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:38:46+09:00",
+  "updated_at": "2026-11-29T14:45:29+09:00",
   "events": [
     {
       "id": "b9a2335e",
@@ -39285,8 +39285,7 @@
         "door": 6000
       },
       "sources": [
-        "theater:lumine",
-        "profile"
+        "theater:lumine"
       ],
       "local_image": null,
       "status": "notified",
@@ -39317,8 +39316,7 @@
         "door": 3200
       },
       "sources": [
-        "theater:omiya",
-        "profile"
+        "theater:omiya"
       ],
       "local_image": null,
       "status": "notified",
@@ -39405,8 +39403,7 @@
         "door": 6000
       },
       "sources": [
-        "theater:lumine",
-        "profile"
+        "theater:lumine"
       ],
       "local_image": null,
       "status": "notified",
@@ -39437,8 +39434,7 @@
         "door": 3200
       },
       "sources": [
-        "theater:omiya",
-        "profile"
+        "theater:omiya"
       ],
       "local_image": null,
       "status": "notified",
@@ -39968,20 +39964,11 @@
         "profile"
       ],
       "local_image": "fliers/7b969ba0.jpg",
-      "status": "updated",
-      "last_updated": "2026-11-29T01:38:46+09:00",
-      "diff": {
-        "members": {
-          "before": "2丁拳銃／ジョイマン／もりやすバンバンビガロ／シマッシュレコード／男性ブランコ／マユリカ／スクールゾーン／オズワルド／他",
-          "after": "2丁拳銃／ジョイマン／もりやすバンバンビガロ／シマッシュレコード／ビスケットブラザーズ／男性ブランコ／マユリカ／スクールゾーン／オズワルド"
-        },
-        "notice": {
-          "before": "※前売券が完売した際には、当日券がない場合がございます。\r\n\r\n■チケット情報■\r\n\r\n＜FANY プレミアム・ID会員先行＞\r\n抽選受付：9/25（金）11:00～9/28（月）11:00\r\n当落発表：9/29（火）18:00頃\r\n\r\n一般発売日：10/5（月）10:00\r\n\r\n■変更履歴■\r\n[追加]\r\n2丁拳銃（9/29）\r\nシマッシュレコード／スクールゾーン（10/2）\r\nあべこうじ（11/9）\r\n\r\n12/1（火）「平日よるの部」に出演を予定していましたあべこうじは、都合により休演いたします。\r\n誠に申し訳ございません。\r\n尚、代演は決まり次第お知らせいたします。",
-          "after": "※前売券が完売した際には、当日券がない場合がございます。\r\n\r\n■チケット情報■\r\n\r\n＜FANY プレミアム・ID会員先行＞\r\n抽選受付：9/25（金）11:00～9/28（月）11:00\r\n当落発表：9/29（火）18:00頃\r\n\r\n一般発売日：10/5（月）10:00\r\n\r\n■変更履歴■\r\n[追加]\r\n2丁拳銃（9/29）\r\nシマッシュレコード／スクールゾーン（10/2）\r\nあべこうじ（11/9）\r\n\r\n12/1（火）「平日よるの部」に出演を予定していましたあべこうじは、都合により休演、\r\nビスケットブラザーズが出演いたします。\r\n誠に申し訳ございません。（11/28更新）"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-09-23T22:22:46+09:00",
-      "notified_at": null
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "25832742",
@@ -41716,9 +41703,10 @@
       ],
       "local_image": "fliers/53019054.jpg",
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-10-23T22:05:10+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "a3ba176b",
@@ -41803,9 +41791,10 @@
       ],
       "local_image": "fliers/2eaebec9.jpg",
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-10-23T22:05:10+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "1f54ba3e",
@@ -42938,9 +42927,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-10-29T13:31:25+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "4f5e2b17",
@@ -44194,7 +44184,7 @@
       "prefecture": "埼玉県",
       "image_url": null,
       "ticket_url": "https://ticket.fany.lol/event/detail/23646/60472",
-      "online_url": null,
+      "online_url": "https://online-ticket.yoshimoto.co.jp/search?q=ZAZY%C3%97%E3%82%B7%E3%83%B3%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%B7%E3%83%86%E3%82%A3%E3%83%84%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%E3%80%8C%E5%8F%8B%E9%81%94%E3%80%8D&type=product",
       "notice": "ZAZY×シンクロニシティのツーマンライブ！シークレットゲストも登場します！\r\n盛りだくさんな60分をお楽しみください！\r\n\r\n前売券が完売した際には、当日券がない場合がございます。\r\n\r\n【チケット情報】\r\n先行期間：11/25（水）11:00～11/27（金）11:00\r\n当落発表：11/28（土）18:00頃\r\nオンライン・一般発売：11/29（日）10:00\r\n※都合により出演者が変更になる場合がございます\r\n\r\n★学生割引有（当日窓口のみ）\r\n　高校生以下は学生証提示で1000円！\r\n　当日券を窓口で購入されるお客様が対象となります。\r\n",
       "price": {
         "advance": 1800,
@@ -45729,16 +45719,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-11-29T01:38:46+09:00",
-      "diff": {
-        "members": {
-          "before": "あべこうじ／５ＧＡＰ／笑福亭笑利／アインシュタイン／ちょんまげラーメン／ネルソンズ／マユリカ／ドンデコルテ／たくろう／他",
-          "after": "５ＧＡＰ／笑福亭笑利／アインシュタイン／ちょんまげラーメン／ネルソンズ／マユリカ／ドンデコルテ／たくろう／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-11-07T13:46:55+09:00",
-      "notified_at": null
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "0544c107",
@@ -45767,9 +45752,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-11-25T16:06:57+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "b73c8f0d",
@@ -45857,16 +45843,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-11-29T01:38:46+09:00",
-      "diff": {
-        "members": {
-          "before": "ショウショウ／あべこうじ／５ＧＡＰ／アインシュタイン／すゑひろがりず／ちょんまげラーメン／ネルソンズ／マユリカ／たくろう／他",
-          "after": "ショウショウ／５ＧＡＰ／アインシュタイン／すゑひろがりず／ちょんまげラーメン／ネルソンズ／マユリカ／たくろう／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-11-07T13:46:55+09:00",
-      "notified_at": null
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "7b5c22ef",
@@ -45895,9 +45876,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-11-25T16:06:57+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "fb254d94",
@@ -45985,16 +45967,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-11-29T01:38:46+09:00",
-      "diff": {
-        "members": {
-          "before": "ショウショウ／あべこうじ／５ＧＡＰ／すゑひろがりず／ちょんまげラーメン／ネルソンズ／マユリカ／豪快キャプテン／たくろう／他",
-          "after": "ショウショウ／５ＧＡＰ／すゑひろがりず／ちょんまげラーメン／ネルソンズ／マユリカ／豪快キャプテン／たくろう／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-11-07T13:46:55+09:00",
-      "notified_at": null
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "b4c6dfef",
@@ -46023,9 +46000,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-11-29T01:38:46+09:00",
       "first_seen": "2026-11-25T16:06:57+09:00",
-      "notified_at": "2026-11-29T01:38:46+09:00"
+      "last_updated": "2026-11-29T01:38:46+09:00",
+      "notified_at": "2026-11-29T01:38:46+09:00",
+      "diff": null
     },
     {
       "id": "60fd6abe",

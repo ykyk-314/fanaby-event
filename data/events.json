@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:45:29+09:00",
+  "updated_at": "2026-11-30T01:44:07+09:00",
   "events": [
     {
       "id": "b9a2335e",
@@ -39466,8 +39466,7 @@
         "online": 1300
       },
       "sources": [
-        "theater:jimbocho",
-        "profile"
+        "theater:jimbocho"
       ],
       "local_image": "fliers/83b5d168.jpg",
       "status": "notified",
@@ -39526,8 +39525,7 @@
         "door": 6000
       },
       "sources": [
-        "theater:lumine",
-        "profile"
+        "theater:lumine"
       ],
       "local_image": null,
       "status": "notified",
@@ -39559,8 +39557,7 @@
         "online": 1300
       },
       "sources": [
-        "theater:omiya",
-        "profile"
+        "theater:omiya"
       ],
       "local_image": null,
       "status": "notified",
@@ -39620,8 +39617,7 @@
         "online": 2500
       },
       "sources": [
-        "theater:lumine",
-        "profile"
+        "theater:lumine"
       ],
       "local_image": "fliers/5a5cc05f.jpg",
       "status": "notified",
@@ -39680,8 +39676,7 @@
         "door": 2500
       },
       "sources": [
-        "theater:roppongi",
-        "profile"
+        "theater:roppongi"
       ],
       "local_image": null,
       "status": "notified",
@@ -40072,20 +40067,21 @@
       "id": "40077d7c",
       "talents": {
         "10708": "シンクロニシティ",
-        "5110": "kento fukaya"
+        "5110": "kento fukaya",
+        "7295": "ケビンス"
       },
       "title": "神保町Kakeru翔SP",
       "date": "2026-12-02",
       "open_time": "17:15",
       "start_time": "17:30",
       "end_time": "18:30",
-      "members": "[ネタ出演者]カラタチ／kento fukaya／からし蓮根／シンクロニシティ／大王／他",
+      "members": "[ネタ出演者]カラタチ／kento fukaya／からし蓮根／ケビンス／シンクロニシティ／大王／DOG FOOD PARTY／湘南ブースト",
       "venue": "神保町よしもと漫才劇場",
       "prefecture": "東京都",
       "image_url": null,
       "ticket_url": "https://ticket.fany.lol/event/detail/22139/56250",
       "online_url": null,
-      "notice": "芸歴8年目以下の翔メンバーに、\r\n極メンバーもプラスした翔LIVEのスペシャル版！\r\n\r\n■チケット■\r\n全席指定\r\n〇先行販売：\r\n　・FANY IDプレミアムメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n　・FANY IDメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n\r\n〇一般販売： 11/5（木）10:00  ",
+      "notice": "芸歴8年目以下の翔メンバーに、\r\n極メンバーもプラスした翔LIVEのスペシャル版！\r\n\r\n■チケット■\r\n全席指定\r\n〇先行販売：\r\n　・FANY IDプレミアムメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n　・FANY IDメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n\r\n〇一般販売： 11/5（木）10:00  \r\n\r\n■変更履歴■\r\n[追加]\r\nケビンス、DOG FOOD PARTY、湘南ブースト(11/29)\r\n",
       "price": {
         "advance": 1500,
         "door": 1800
@@ -40095,11 +40091,20 @@
         "profile"
       ],
       "local_image": null,
-      "status": "new",
+      "status": "updated",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "diff": {
+        "members": {
+          "before": "[ネタ出演者]カラタチ／kento fukaya／からし蓮根／シンクロニシティ／大王／他",
+          "after": "[ネタ出演者]カラタチ／kento fukaya／からし蓮根／ケビンス／シンクロニシティ／大王／DOG FOOD PARTY／湘南ブースト"
+        },
+        "notice": {
+          "before": "芸歴8年目以下の翔メンバーに、\r\n極メンバーもプラスした翔LIVEのスペシャル版！\r\n\r\n■チケット■\r\n全席指定\r\n〇先行販売：\r\n　・FANY IDプレミアムメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n　・FANY IDメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n\r\n〇一般販売： 11/5（木）10:00  ",
+          "after": "芸歴8年目以下の翔メンバーに、\r\n極メンバーもプラスした翔LIVEのスペシャル版！\r\n\r\n■チケット■\r\n全席指定\r\n〇先行販売：\r\n　・FANY IDプレミアムメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n　・FANY IDメンバー\r\n　　10/25（日）11:00 ～ 10/28（水）11:00\r\n\r\n〇一般販売： 11/5（木）10:00  \r\n\r\n■変更履歴■\r\n[追加]\r\nケビンス、DOG FOOD PARTY、湘南ブースト(11/29)\r\n"
+        }
+      },
       "first_seen": "2026-10-23T22:05:10+09:00",
-      "last_updated": "2026-10-23T22:05:10+09:00",
-      "notified_at": null,
-      "diff": null
+      "notified_at": null
     },
     {
       "id": "149070d5",
@@ -40562,7 +40567,7 @@
       "open_time": "10:45",
       "start_time": "11:00",
       "end_time": null,
-      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ネイビーズアフロ／豪快キャプテン／cacao／MC：おもしろジャンケン",
+      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ネイビーズアフロ／豪快キャプテン／cacao／前説：おもしろジャンケン",
       "venue": "森ノ宮よしもと漫才劇場",
       "prefecture": "大阪府",
       "image_url": null,
@@ -40574,11 +40579,16 @@
         "profile"
       ],
       "local_image": null,
-      "status": "notified",
+      "status": "updated",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "diff": {
+        "members": {
+          "before": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ネイビーズアフロ／豪快キャプテン／cacao／MC：おもしろジャンケン",
+          "after": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ネイビーズアフロ／豪快キャプテン／cacao／前説：おもしろジャンケン"
+        }
+      },
       "first_seen": "2026-10-25T12:20:28+09:00",
-      "last_updated": "2026-11-25T16:06:57+09:00",
-      "notified_at": null,
-      "diff": null
+      "notified_at": null
     },
     {
       "id": "ee8172a2",
@@ -40650,7 +40660,7 @@
       "open_time": "13:15",
       "start_time": "13:30",
       "end_time": null,
-      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ドーナツ・ピーナツ／フースーヤ／cacao／MC：おもしろジャンケン",
+      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ドーナツ・ピーナツ／フースーヤ／cacao／前説：おもしろジャンケン",
       "venue": "森ノ宮よしもと漫才劇場",
       "prefecture": "大阪府",
       "image_url": null,
@@ -40662,11 +40672,16 @@
         "profile"
       ],
       "local_image": null,
-      "status": "notified",
+      "status": "updated",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "diff": {
+        "members": {
+          "before": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ドーナツ・ピーナツ／フースーヤ／cacao／MC：おもしろジャンケン",
+          "after": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／黒帯／ドーナツ・ピーナツ／フースーヤ／cacao／前説：おもしろジャンケン"
+        }
+      },
       "first_seen": "2026-10-25T12:20:28+09:00",
-      "last_updated": "2026-11-25T16:06:57+09:00",
-      "notified_at": null,
-      "diff": null
+      "notified_at": null
     },
     {
       "id": "d62fe3b4",
@@ -40766,7 +40781,7 @@
       "open_time": "15:45",
       "start_time": "16:00",
       "end_time": null,
-      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／ネイビーズアフロ／豪快キャプテン／もも／愛凛冴／cacao／MC：おもしろジャンケン",
+      "members": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／ネイビーズアフロ／豪快キャプテン／もも／愛凛冴／cacao／前説：おもしろジャンケン",
       "venue": "森ノ宮よしもと漫才劇場",
       "prefecture": "大阪府",
       "image_url": null,
@@ -40778,11 +40793,16 @@
         "profile"
       ],
       "local_image": null,
-      "status": "notified",
+      "status": "updated",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "diff": {
+        "members": {
+          "before": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／ネイビーズアフロ／豪快キャプテン／もも／愛凛冴／cacao／MC：おもしろジャンケン",
+          "after": "しずる／ミルクボーイ／ななまがり／ツートライブ／ビスケットブラザーズ／ゆにばーす／めぞん／ネイビーズアフロ／豪快キャプテン／もも／愛凛冴／cacao／前説：おもしろジャンケン"
+        }
+      },
       "first_seen": "2026-10-25T12:20:28+09:00",
-      "last_updated": "2026-11-25T16:06:57+09:00",
-      "notified_at": null,
-      "diff": null
+      "notified_at": null
     },
     {
       "id": "f12d135c",
@@ -43450,6 +43470,33 @@
       "diff": null
     },
     {
+      "id": "375e20ad",
+      "talents": {
+        "2772": "マヂカルラブリー"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-26",
+      "open_time": "09:30",
+      "start_time": "10:00",
+      "end_time": null,
+      "members": "[漫才・落語]千鳥／月亭八方／テンダラー／アインシュタイン／ガクテンソク／マヂカルラブリー／ミキ／EXIT\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
+    },
+    {
       "id": "3813c3ce",
       "talents": {
         "5110": "kento fukaya"
@@ -43604,6 +43651,33 @@
       "last_updated": "2026-11-12T00:56:04+09:00",
       "notified_at": null,
       "diff": null
+    },
+    {
+      "id": "6bc4ab99",
+      "talents": {
+        "2772": "マヂカルラブリー"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-26",
+      "open_time": "12:30",
+      "start_time": "13:00",
+      "end_time": null,
+      "members": "[漫才・落語]海原やすよ ともこ／千鳥／月亭八方／アインシュタイン／マヂカルラブリー／ミキ／EXIT\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
     },
     {
       "id": "20849f51",
@@ -43763,6 +43837,33 @@
       "diff": null
     },
     {
+      "id": "37002a6f",
+      "talents": {
+        "2772": "マヂカルラブリー"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-26",
+      "open_time": "15:30",
+      "start_time": "16:00",
+      "end_time": null,
+      "members": "[漫才・落語]海原やすよ ともこ／千鳥／月亭八方／アインシュタイン／ガクテンソク／マヂカルラブリー／ミキ／EXIT\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
+    },
+    {
       "id": "60390555",
       "talents": {
         "10708": "シンクロニシティ"
@@ -43851,6 +43952,33 @@
       "last_updated": "2026-11-28T02:51:20+09:00",
       "notified_at": "2026-11-28T02:51:21+09:00",
       "diff": null
+    },
+    {
+      "id": "140093f8",
+      "talents": {
+        "2772": "マヂカルラブリー"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-26",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "end_time": null,
+      "members": "[漫才・落語]月亭八方／テンダラー／アインシュタイン／ガクテンソク／マヂカルラブリー／ミキ／EXIT\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
     },
     {
       "id": "55b330d6",
@@ -44264,6 +44392,33 @@
       "diff": null
     },
     {
+      "id": "a78f6857",
+      "talents": {
+        "5114": "マユリカ"
+      },
+      "title": "笑い納め！よしもとお笑いライブin森ノ宮WWホール2026",
+      "date": "2026-12-28",
+      "open_time": "10:30",
+      "start_time": "11:15",
+      "end_time": null,
+      "members": "海原やすよ ともこ、レイザーラモン、アキナ、ツートライブ、ニューヨーク、マユリカ、滝音、フースーヤ、ヨネダ2000、例えば炎　ほか",
+      "venue": "COOL JAPAN PARK OSAKA WWホール",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "notified",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": "2026-11-30T01:44:07+09:00"
+    },
+    {
       "id": "56f26b0c",
       "talents": {
         "5997": "ビスケットブラザーズ"
@@ -44404,6 +44559,33 @@
       "diff": null
     },
     {
+      "id": "7a46a76f",
+      "talents": {
+        "5114": "マユリカ"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-28",
+      "open_time": "15:30",
+      "start_time": "16:00",
+      "end_time": null,
+      "members": "[漫才・落語]オール阪神・巨人／かまいたち／西川のりお・上方よしお／COWCOW／桂かい枝／ニューヨーク／マユリカ／たくろう\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
+    },
+    {
       "id": "3fc4bd0a",
       "talents": {
         "7295": "ケビンス"
@@ -44524,6 +44706,33 @@
       "last_updated": "2026-11-11T01:06:42+09:00",
       "notified_at": "2026-11-11T01:06:43+09:00",
       "diff": null
+    },
+    {
+      "id": "3f4da645",
+      "talents": {
+        "5114": "マユリカ"
+      },
+      "title": "１２月本公演【冬休み特別興行・年末年始特別興行】",
+      "date": "2026-12-28",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "end_time": null,
+      "members": "[漫才・落語]オール阪神・巨人／西川のりお・上方よしお／ザ・ぼんち／COWCOW／桂かい枝／ニューヨーク／マユリカ／たくろう\n[新喜劇]酒井藍／内場勝則／末成映薫／Mr.オクレ／松浦真也／森田まりこ／浅香あき恵／山田花子／烏川耕一／清水けんじ／太田芳伸／谷川友梨／大黒笑けいけい／もじゃ吉田／多和田上人／レイチェル／小寺真理／伊丹祐貴／吉岡友見／横山裕輝",
+      "venue": "なんばグランド花月",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "new",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": null
     },
     {
       "id": "f32df106",
@@ -47033,6 +47242,33 @@
       "diff": null
     },
     {
+      "id": "47bef085",
+      "talents": {
+        "5110": "kento fukaya"
+      },
+      "title": "クイズ！Let'sプロフィール！",
+      "date": "2027-01-09",
+      "open_time": "17:45",
+      "start_time": "18:00",
+      "end_time": null,
+      "members": "kento fukaya／他／[MC] cacao 浦田スターク",
+      "venue": "よしもと道頓堀シアター",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "notified",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": "2026-11-30T01:44:07+09:00"
+    },
+    {
       "id": "e9003097",
       "talents": {
         "2772": "マヂカルラブリー"
@@ -47059,6 +47295,33 @@
       "last_updated": "2026-10-24T21:27:30+09:00",
       "notified_at": null,
       "diff": null
+    },
+    {
+      "id": "feadca2d",
+      "talents": {
+        "8060": "下川はじメロディ"
+      },
+      "title": "深淵ネタバトル",
+      "date": "2027-01-09",
+      "open_time": "19:15",
+      "start_time": "19:30",
+      "end_time": null,
+      "members": "ダブルアート 真べぇ／うみひこ／おたまじゃくし中西／ジャーマンズ／しゅんすけ／なるほどなぁ／のびのびハッピーズ／帝国チーズグラタン／[ゲスト] ジョックロック",
+      "venue": "よしもと道頓堀シアター",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "notified",
+      "first_seen": "2026-11-30T01:44:06+09:00",
+      "last_updated": "2026-11-30T01:44:06+09:00",
+      "notified_at": "2026-11-30T01:44:07+09:00"
     },
     {
       "id": "3a2fa202",

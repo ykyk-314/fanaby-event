@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:52:25+09:00",
+  "updated_at": "2026-12-20T12:45:54+09:00",
   "events": [
     {
       "id": "b9a2335e",
@@ -44394,9 +44394,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-12-19T22:52:24+09:00",
       "first_seen": "2026-12-16T20:04:36+09:00",
-      "notified_at": "2026-12-19T22:52:25+09:00"
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": "2026-12-19T22:52:25+09:00",
+      "diff": null
     },
     {
       "id": "f959562d",
@@ -46328,7 +46329,8 @@
       "status": "notified",
       "first_seen": "2026-12-19T22:52:24+09:00",
       "last_updated": "2026-12-19T22:52:24+09:00",
-      "notified_at": "2026-12-19T22:52:25+09:00"
+      "notified_at": "2026-12-19T22:52:25+09:00",
+      "diff": null
     },
     {
       "id": "134fe75f",
@@ -46865,9 +46867,10 @@
       ],
       "local_image": null,
       "status": "notified",
-      "last_updated": "2026-12-19T22:52:24+09:00",
       "first_seen": "2026-11-23T14:54:07+09:00",
-      "notified_at": "2026-12-19T22:52:25+09:00"
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": "2026-12-19T22:52:25+09:00",
+      "diff": null
     },
     {
       "id": "9a17bf19",
@@ -46958,9 +46961,10 @@
       ],
       "local_image": "fliers/8fbf11b0.jpg",
       "status": "notified",
-      "last_updated": "2026-12-19T22:52:24+09:00",
       "first_seen": "2026-11-24T04:52:14+09:00",
-      "notified_at": "2026-12-19T22:52:25+09:00"
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": "2026-12-19T22:52:25+09:00",
+      "diff": null
     },
     {
       "id": "a4c7d081",
@@ -48707,16 +48711,11 @@
         "profile"
       ],
       "local_image": "fliers/d038b270.jpg",
-      "status": "updated",
-      "last_updated": "2026-12-19T22:52:24+09:00",
-      "diff": {
-        "members": {
-          "before": "吉田たち／kento fukaya／カベポスター／ダブルヒガシ／フースーヤ／ヨネダ2000／ジョックロック／空前メテオ／[MC] スマイル",
-          "after": "吉田たち／kento fukaya／カベポスター／ダブルヒガシ／フースーヤ／ヨネダ2000／ジョックロック／空前メテオ／満丸／[MC] スマイル"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-12-01T05:50:47+09:00",
-      "notified_at": null
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "46d04916",
@@ -48907,7 +48906,7 @@
       "members": "[企画ライブ]ミカボ／シンクロニシティ／ゲスト：ゆにばーす",
       "venue": "神保町よしもと漫才劇場",
       "prefecture": "東京都",
-      "image_url": null,
+      "image_url": "https://feed-cdn.yoshimoto.co.jp/img/poster/perm/00000000000000024425_1_20261220105426675.jpg",
       "ticket_url": "https://ticket.fany.lol/event/detail/23309/59848",
       "online_url": "https://online-ticket.yoshimoto.co.jp/products/%E6%BC%AB%E6%89%8D%E6%BC%AB%E3%82%B7%E3%83%A7%E3%83%B39%E5%85%861%E5%8D%835%E5%8F%B7%E5%AE%A4-1-9-17-15",
       "notice": "ミカボとシンクロニシティが切磋琢磨していこうというライブが4月から始動しました！毎回ゲストとともに切磋琢磨させていただきます！\r\n\r\n■チケット■\r\n全席指定\r\n〇先行販売：\r\n　・FANY IDプレミアムメンバー\r\n　　11/25 (水) 11:00 ～ 11/28 (土) 11:00\r\n　・FANY IDメンバー\r\n　　11/25 (水) 11:00 ～ 11/28 (土) 11:00\r\n\r\n〇一般販売： 12/5 (土) 10:00\r\n\r\n〇配信： 12/5 (土) 10:00",
@@ -48920,12 +48919,11 @@
         "theater:jimbocho",
         "profile"
       ],
-      "local_image": null,
+      "local_image": "fliers/b0deb2be.jpg",
       "status": "notified",
+      "last_updated": "2026-12-20T12:45:54+09:00",
       "first_seen": "2026-11-24T04:52:14+09:00",
-      "last_updated": "2026-11-25T16:06:57+09:00",
-      "notified_at": "2026-11-25T16:06:57+09:00",
-      "diff": null
+      "notified_at": "2026-12-20T12:45:54+09:00"
     },
     {
       "id": "47bef085",
@@ -49577,7 +49575,8 @@
       "status": "new",
       "first_seen": "2026-12-19T22:52:24+09:00",
       "last_updated": "2026-12-19T22:52:24+09:00",
-      "notified_at": null
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "877aa612",
@@ -49632,7 +49631,8 @@
       "status": "new",
       "first_seen": "2026-12-19T22:52:24+09:00",
       "last_updated": "2026-12-19T22:52:24+09:00",
-      "notified_at": null
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "ceb51c93",
@@ -52444,6 +52444,33 @@
       "diff": null
     },
     {
+      "id": "0e3eebcc",
+      "talents": {
+        "7295": "ケビンス"
+      },
+      "title": "ケビンス 山口コンボイが後輩芸人とお客様の相談に乗る60分",
+      "date": "2027-01-31",
+      "open_time": "14:40",
+      "start_time": "15:00",
+      "end_time": null,
+      "members": "ケビンス 山口コンボイ／cacao 高橋／彼岸花 坂本／ミケネ系 吉田ザオリク／国背負い こけ若／[MC] アイラブ地球 コウノ・オブ・ザ・イヤー",
+      "venue": "よしもと道頓堀シアター",
+      "prefecture": "大阪府",
+      "image_url": null,
+      "ticket_url": null,
+      "online_url": null,
+      "notice": null,
+      "price": null,
+      "sources": [
+        "profile"
+      ],
+      "local_image": null,
+      "status": "notified",
+      "first_seen": "2026-12-20T12:45:54+09:00",
+      "last_updated": "2026-12-20T12:45:54+09:00",
+      "notified_at": "2026-12-20T12:45:54+09:00"
+    },
+    {
       "id": "bf0f54a1",
       "talents": {
         "5114": "マユリカ"
@@ -53460,16 +53487,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-12-19T22:52:24+09:00",
-      "diff": {
-        "members": {
-          "before": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他",
-          "after": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／大王／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-12-10T22:07:54+09:00",
-      "notified_at": null
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "96f80b7d",
@@ -53493,16 +53515,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-12-19T22:52:24+09:00",
-      "diff": {
-        "members": {
-          "before": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他",
-          "after": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／大王／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-12-10T22:07:54+09:00",
-      "notified_at": null
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "4af479a8",
@@ -53526,16 +53543,11 @@
         "profile"
       ],
       "local_image": null,
-      "status": "updated",
-      "last_updated": "2026-12-19T22:52:24+09:00",
-      "diff": {
-        "members": {
-          "before": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他",
-          "after": "もりやすバンバンビガロ／ビスケットブラザーズ／さや香／EXIT／大王／レイザーラモン／５ＧＡＰ／＜ゲームコーナー＞／他"
-        }
-      },
+      "status": "notified",
       "first_seen": "2026-12-10T22:07:54+09:00",
-      "notified_at": null
+      "last_updated": "2026-12-19T22:52:24+09:00",
+      "notified_at": null,
+      "diff": null
     },
     {
       "id": "fa44b4e2",
